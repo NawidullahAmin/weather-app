@@ -1,0 +1,5 @@
+WEATHER INFORMATION
+
+    Kabul: Hot
+    Mazar: Warm
+    Baghlan: Rainy
